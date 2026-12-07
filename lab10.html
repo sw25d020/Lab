@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="toglogch1" onclick="shooshideh()">Тоглогч 1 шоо</button>
+    <button id="toglogch2" onclick="shooshideh2()">Тоглогч 2 шоо</button>
+    <img class="dice" width="100">
+    <p id="onoo1">Тоглогч 1 оноо: 0</p>
+    <p id="onoo2">Тоглогч 2 оноо: 0</p>
+    <h2 id="urdun"></h2>
+    <script>
+        let toglogchtovch=document.getElementById("toglogch1");
+        let shoohayh=0;
+        let onoo= 0;
+        function shooshideh(){
+            shoohayh +=1;
+            darah(1);
+            if(shoohayh==3){
+                toglogchtovch.style.display="none";
+            }
+        }
+        let toglogchtovch2=document.getElementById("toglogch2");
+        let shoohayh2=0;
+        let onoo1=0;
+        function shooshideh2(){
+            shoohayh2 += 1;
+            darah(2);
+            if(shoohayh2==3){
+                toglogchtovch2.style.display="none";
+            }
+        }
+        let Shoo = document.querySelector(".dice");
+        Shoo.style.display = "none";
+        function darah(toglogch){
+            let Shoo1 = Math.floor(Math.random() * 6) + 1;
+            Shoo.style.display = "block";
+            Shoo.src = "image/" + Shoo1 + ".png";
+            if(toglogch == 1){
+                onoo += Shoo1;
+                document.getElementById("onoo1").innerHTML="Тоглогч 1 оноо: "+onoo;
+            }
+            else{
+                onoo1+= Shoo1;
+                document.getElementById("onoo2").innerHTML="Тоглогч 2 оноо: "+onoo1;
+            }
+            if(shoohayh==3 &&shoohayh2 == 3){
+                if(onoo>onoo1){
+                    document.getElementById("urdun").innerHTML="Тоглогч 1 хожлоо";
+                }
+                else if(onoo1>onoo){
+                    document.getElementById("urdun").innerHTML="Тоглогч 2 хожлоо";
+                }
+                else{
+                    document.getElementById("urdun").innerHTML="Тэнцлээ";
+                }
+            }
+        }
+    </script>
+</body>
+</html>
