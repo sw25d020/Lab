@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="achaallah()">
+    <h2 id="text2"></h2> 
+         <input onkeydown="hevleh(event)" type="text" id="txt" placeholder="ta utga oruulna uu...">
+<div id="div" style="color: green; width: 500px; height: 500px; border: 1px solid; position: relative;">
+    <h2 id="zuun" style="position: absolute; left: 0; top: 40%;"></h2>
+    <h2 id="baruun" style="position: absolute; right: 0; top: 40%;"></h2>
+    <h2 id="door" style="position: absolute; bottom: 0; left: 40%;"></h2>
+    <h2 id="deer" style="position: absolute; top: 0; left: 40%;"></h2>
+</div>
+<br>
+<input onkeydown="color()" type="text" id="txt2"></input>
+<br>
+<div id="box" style="border: 1px solid ;background-color: white; width: 500px; height: 500px;">
+    <button onclick="hemjee()" ondblclick="tomruulah()">хэмжээ өөрчлөх</button>
+    <h1 id="name">Нэр : Билгүүн</h1>
+    <h1 id="age">Нас : 19</h1>
+    <h1 id="uni">Их сургууль : Мандах</h1>
+</div>
+<script>
+    function hevleh(){
+        if(event.key=="Enter"){
+            let a=document.getElementById("txt").value;
+            document.getElementById("zuun").innerHTML=a;
+            document.getElementById("baruun").innerHTML=a;
+            document.getElementById("door").innerHTML=a;
+            document.getElementById("deer").innerHTML=a;
+        }
+    } 
+function color(){
+    if(event.key=="r"){
+        document.getElementById("box").style.backgroundColor="red";
+        document.getElementById("name").style.color="white";
+        document.getElementById("uni").style.color="white";
+        document.getElementById("age").style.color="white";
+    }
+    else if(event.key=="b"){
+        document.getElementById("name").style.color="blue";
+        document.getElementById("uni").style.color="blue";
+        document.getElementById("age").style.color="blue";
+    }
+    else if(event.key=="g"){
+        document.getElementById("name").style.color="green";
+        document.getElementById("uni").style.color="green";
+        document.getElementById("age").style.color="green";
+    }
+}
+function achaallah(){
+    document.getElementById("text2").innerHTML="Хуудас ачааллаж байна...";
+}
+function hemjee(){
+    document.getElementById("box").style.width = "300px";
+    document.getElementById("box").style.height = "300px";
+}
+function tomruulah(){
+    document.getElementById("box").style.width = "700px";
+    document.getElementById("box").style.height = "700px";
+}
+</script>
+</body>
+</html>
