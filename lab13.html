@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Билет 1-1 : <span id="too"></span></h1>
+     <h1>Билет 1-2 : <span id="arr"></span></h1>
+     <h1>pop : <span id="pop"></span></h1>
+     <h1>push : <span id="push"></span></h1>
+     <h1>Билет 1-3 : </h1>
+     <input onkeydown="sum(event)" type="number" id="num" placeholder="toogoo oruulna uu.."></input>
+     <h1 id="hariu" style="color: blue;"></h1>
+     <h1>Билет 2-1 : <span id="too"></span></h1>
+     <p> <span id="randomToo"></span></p>
+     <h1>Их тоо : <span id="ihToo"></span></h1>
+     <h1>бага тоо : <span id="bagaToo"></span></h1>
+     <h1>Билет 2-2 : <span id="too"></span></h1>
+     <div id="div" style="background-color: red; width: 100px; height: 100px;"></div>
+     <br>
+     <button onclick="color()">Өнгө солих</button>
+     </div>
+     <h1>Билет 3-1 : <span id="tooo"></span></h1>
+     <h2 >Random Тоо : <span id="RandomToo"></span></h2>
+     <h1 id="" style="color: green;">Их тоо : <span id="IhToo"></span></h1>
+     <h1>Билет 3-2 : <span id="x"></span></h1>
+     <h1>Splice : <span id="splice"></span> </h1>
+     <h1>Slice : <span id="slice"></span> </h1>
+     <h1>IndexOf : <span id="index"></span></h1>
+     <h1>Билет 4-1 : </h1>
+     <h2><span id="randommToo"></span></h2>
+     <h1 style="color: red;">Бага тоо : <span id="BagaToo"></span></h1>
+     <h1>Билет 4-2 : <span id="arr2"></span></h1>
+     <h1>Shift : <span id="shift"></span> </h1>
+     <h1>Unshift : <span id="unshift"></span> </h1>
+     <h1>LastIndexOf : <span id="LastIndexOf"></span></h1>
+     <h1>Билет 5-1 : <span id="randomToo2"></span></h1>
+     <h2><span id="randomToo2"></span></h2>
+     <h1 style="color: red;">Бага тоо : <span id="bagaToo2"></h1>
+     <h1>Их тоо : <span id="ihToo2"></span></h1>
+     <h1>Билет 6-3 : </h1>
+     <input onkeydown="urjver(event)" type="number" id="num2" placeholder="toogoo oruulna uu.."></input>
+     <h1 id="hariu2" style="color: blue;"></h1>
+    <script>
+        //билет1-1
+        let too = document.getElementById("too");
+        let arr =[];
+        for (let i=0; i<10; i++){
+            let Too =Math.floor(Math.random()*10)+1;
+            arr.push(Too);
+        }
+
+too.innerHTML=arr;
+//билет1-2
+       let jishee = document.getElementById("arr")
+       let pop = document.getElementById("pop")
+       let push = document.getElementById("push")
+       let newArr = [12,34,45,67,78];
+       jishee.innerHTML = newArr
+       newArr.pop();
+       pop.innerHTML =newArr;
+       newArr.push(99);
+       push.innerHTML =newArr;
+//билет1-3
+       let i =0;
+       let input=document.getElementById("num");
+       function sum(event){
+        if (event.key == "Enter"){
+            i += parseInt(input.value);
+            document.getElementById("hariu").innerHTML=i;
+            input.value="";
+        }
+       }
+//билет1-4
+       let txt ="Javascript";
+       let newTxt = "";
+       for (let x in txt){
+        if (txt[x] !="a"){
+            newTxt += txt[x];
+        }else{
+            newTxt +="b";
+        }
+       }
+       console.log(newTxt);
+//билет2-1
+let randomToo = document.getElementById("randomToo");
+let bagaToo = document.getElementById("bagaToo");
+let ihToo = document.getElementById("ihToo");
+let nnewArr = [];
+let max=0;
+let min=100;
+for (let i=0; i<10; i++){
+            let too =Math.floor(Math.random()*100)+1;
+            nnewArr.push(too);
+            if(max <nnewArr[i]){
+                max = nnewArr[i];
+            } else if (min>nnewArr[i]){
+                min=nnewArr[i];
+            }
+        }
+        randomToo.innerHTML=nnewArr;
+        ihToo.innerHTML=max;
+        bagaToo.innerHTML=min;
+//билет2-3
+function color(){
+    document.getElementById("div").style.backgroundColor="blue";
+}
+//билет2-4
+let newwtxt ="Javascript";
+       let newwTxt = "";
+       for (let x of txt){
+        if (x!="a"){
+            newwTxt += x;
+        }
+       }
+       console.log(newwTxt);
+//билет3-1
+let RandomToo = document.getElementById("RandomToo")
+let IhToo = document.getElementById("IhToo");
+let NewArr =[];
+let maxx=0;
+for(let i=0; i<2;i++){
+    let tooo = Math.floor(Math.random()*6)+1;
+    NewArr.push(tooo);
+    if(maxx<tooo){
+        maxx = tooo;
+    }
+}
+RandomToo.innerHTML=NewArr;
+IhToo.innerHTML=maxx;
+//Билет3-2
+let Jishee = document.getElementById("x")
+       let slice = document.getElementById("slice")
+       let splice = document.getElementById("splice")
+       let index = document.getElementById("index")
+       let x = ["Jan", "Feb", "Mar", "Apr", "May", "Jun","Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+       Jishee.innerHTML = x
+       let newwarr = x.slice(7, 11);
+       slice.innerHTML =newwarr;
+       x.splice(7,4);
+       splice.innerHTML =x;
+       index.innerHTML = x.indexOf("Jan");
+//Билет3-4
+// let utga="";
+// while(utga!="stop"){
+//     utga=prompt("stop гэвэл зогсоно");
+// }
+//билет4-1
+let randommToo = document.getElementById("randommToo");
+let BagaToo = document.getElementById("BagaToo");
+let Newarr=[];
+let minn = 20;
+for(let i=0;i<2;i++){
+    let Tooo =Math.floor(Math.random()*20)+1;
+    Newarr.push(Tooo);
+    if(minn>Tooo){
+        minn=Tooo;
+    }
+}
+randommToo.innerHTML=Newarr;
+BagaToo.innerHTML=minn;
+//билет4-2
+let jishee2 = document.getElementById("arr2");
+let shift = document.getElementById("shift");
+let unshift = document.getElementById("unshift");
+let LastIndexOf = document.getElementById("LastIndexOf");
+let newArr2 =[12,34,56,78,90];
+jishee2.innerHTML=newArr2;
+newArr2.shift();
+shift.innerHTML=newArr2;
+newArr2.unshift(99);
+unshift.innerHTML=newArr2;
+LastIndexOf.innerHTML = newArr2.lastIndexOf(56);
+//билет5-1
+let randomToo2=document.getElementById("randomToo2")
+let bagaToo2 = document.getElementById("bagaToo2");
+let ihToo2 = document.getElementById("ihToo2");
+let newArr3=[];
+let max2=0;
+let min2=100;
+for(let i=0;i<2;i++){
+    let too2 =Math.floor(Math.random()*100)+1;
+    newArr3.push(too2);
+    if(max2<too2){
+    max2=too2;
+    }if(min2>too2)
+    min2=too2;
+}
+randomToo2.innerHTML=newArr3;
+bagaToo2.innerHTML=min2;
+ihToo2.innerHTML=max2;
+//билет5-4
+for(let i = 1; i <= 9; i++){
+    let txt2 = "";
+
+    for(let j = 1; j <= i; j++){
+        txt2 += i;
+    }
+    console.log(txt2);
+}
+//билет6-3
+let z =1;
+       let input2=document.getElementById("num2");
+       function urjver(event){
+        if (event.key == "Enter"){
+            z *= parseInt(input2.value);
+            document.getElementById("hariu2").innerHTML=z;
+            input2.value="";
+        }
+       }
+//билет6-4
+for(let i = 9; i >= 1; i--){
+    let txt3 = "";
+    for(let j = 1; j <= i; j++){
+        txt3 += j;
+    }
+console.log(txt3)
+}
+    </script>
+</body>
+</html>
